@@ -1,3 +1,1 @@
-![bandera](http://pluspng.com/img-png/bolivia-png-an-error-occurred-1000.png)
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgtgqWriYU-bmUflMaQ3zbmEGntwxiFeg7QfLuPK1puDOpRdw2)
+![](https://static1.squarespace.com/static/57af6549be6594d28da31e3a/t/5a5666179140b755af311ac5/1515611684723/Blockchain-1.jpg?format=500w)
