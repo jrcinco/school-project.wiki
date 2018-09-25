@@ -1,1 +1,1 @@
-![](https://static1.squarespace.com/static/57af6549be6594d28da31e3a/t/5a5666179140b755af311ac5/1515611684723/Blockchain-1.jpg?format=700w)
+![](https://static1.squarespace.com/static/57af6549be6594d28da31e3a/t/5a5666179140b755af311ac5/1515611684723/Blockchain-1.jpg?format=100w&format=50h)
